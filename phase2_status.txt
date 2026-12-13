@@ -1,0 +1,11 @@
+SHIELD-ONE Phase 2: Web App + Credential Scanning + MITM Proxy + Web UI
+================================================================
+
+Phase 2 is building on the Phase 1 foundation:
+- AssetGraph and ExplorationGraph from Phase 1
+- Adding Web Application Scanner (nikto/gobuster)
+- Adding Credential/Secret Scanner (trufflehog)
+- Adding OSINT Collector (theHarvester)
+- Building MITM Proxy for evidence capture
+- Designing Web UI task creation and progress flow
+================================================================
